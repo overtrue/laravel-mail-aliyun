@@ -4,7 +4,7 @@
     "type": "library",
     "require": {
         "php": "^8.3",
-        "guzzlehttp/guzzle": "^7.0",
+        "guzzlehttp/guzzle": "^7.19.1",
         "laravel/framework": "^13.0",
         "symfony/mailer": "^7.4|^8.0"
     },
