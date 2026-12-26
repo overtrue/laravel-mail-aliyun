@@ -8,6 +8,9 @@
         "laravel/framework": "^13.0",
         "symfony/mailer": "^7.4|^8.0"
     },
+    "conflict": {
+        "laravel/framework": ">=13.0.0 <13.46.0"
+    },
     "license": "MIT",
     "authors": [
         {
